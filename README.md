@@ -1,5 +1,7 @@
 # Didier Senou - Frontend Product Engineer  
 
+![Profile views](https://komarev.com/ghpvc/?username=Didier-ds&color=blueviolet)
+
 ## TLDR:  
 Frontend Engineer specializing in scalable product architecture and high-performance interfaces for global FinTech (Digital Wallet Infrastructure) and Web3 (Solana Ecosystem) products.  
 
